@@ -1,7 +1,7 @@
 /* Elias Vent design tokens (Framer color styles) */
 :root {
   --white: rgb(255, 255, 255);
-  --black: #4F9DB5;
+  --black: #000000;
   --grey: rgb(230, 230, 230);
   --grey-50: rgba(230, 230, 230, 0.05);
   --white-20: rgba(255, 255, 255, 0.2);
@@ -1854,7 +1854,7 @@ textarea.input {
 }
 
 .pcard-front {
-  background: #043259;
+  background: linear-gradient(189deg,rgba(4, 50, 89, 1) 0%, rgba(0, 0, 0, 1) 100%);
   border: 1px solid var(--grey-50);
   justify-content: space-between;
 }
@@ -1937,13 +1937,7 @@ textarea.input {
   height: 640px;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    #043259 0%,
-    #043259 28%,
-    #4f9db5 72%,
-    #4f9db5 100%
-  );
+  background: radial-gradient(circle, #141414 34%, transparent 70%);
   z-index: 500;
   pointer-events: none;
 }
