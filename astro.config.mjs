@@ -6,7 +6,7 @@ import icon from "astro-icon";
 
 export default defineConfig({
   output: "static",
-  site: "https://elias-vent.startfrom.co",
+  site: "https://boostoxygenecuador.com/",
   // Styles go into the page itself, so the first paint does not wait for a stylesheet request.
   build: { inlineStylesheets: "always" },
   // sitemap-index.xml for search engines; the 404 page is left out.
